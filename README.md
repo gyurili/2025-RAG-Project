@@ -126,8 +126,8 @@ chmod +x run.sh
 
 ---
 
-- 📘 **최종 보고서**: [다운로드](https://drive.google.com/file/d/1y3Ksc8yg2JgfvVLnvcHZzNBn48v7iMOX/view?usp=sharing)
-- 📽️ **발표자료 (PPT)**: [다운로드](https://drive.google.com/file/d/1Hgv__uSKvIcGBbNXhE-uS1NUE0cW6XMM/view?usp=sharing)
+- 📘 **최종 보고서**: [다운로드](https://drive.google.com/file/d/1aCtiwDwzeHWhpxz7IsijT1mnAZ6_U_Vw/view?usp=sharing)
+- 📽️ **발표자료 (PPT)**: [다운로드](https://drive.google.com/file/d/13qmNE9DL6CMdAx4hpNCm7_tFzo98Vabd/view?usp=sharing)
 - 🗂️ **팀원별 협업 일지**
   - [정영선 협업일지](https://sapphire-cart-f52.notion.site/1f101c050cec803fb4aef0a5f8267fcf?pvs=74)
   - [구극모 협업일지](https://www.notion.so/1f1e1cd92be6809ba031d7caa012936e?source=copy_link)
